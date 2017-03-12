@@ -6,8 +6,8 @@
 ```bash
 mkdir mediathekview
 cd mediathekview
-git clone https://github.com/mediathekview/MSearch.git
-cd MSearch
+git clone https://github.com/mediathekview/MLib.git
+cd MLib
 ```
 
 # Workflow
@@ -21,8 +21,8 @@ cd MediathekView
 ```
 
 # Entwicklung mit Netbeans
-* Verzeichnisse `MSearch` mit Netbeans öffnen
+* Verzeichnisse `MLib` mit Netbeans öffnen
 
 # Entwicklung mit Eclipse
 * Falls noch nicht vorhanden: [Plugin buildship](https://projects.eclipse.org/projects/tools.buildship) installieren
-* Projekt `MSearch` als Gradle-Projekt importieren.
+* Projekt `MLib` als Gradle-Projekt importieren.
